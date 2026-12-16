@@ -1,0 +1,8 @@
+{
+  "listen": ":8080",
+  "admin_token": "",
+  "data_file": "data/licenses.json",
+  "key_file": "data/panel_ec.key.pem",
+  "enforce_client_hmac": true,
+  "wide_response": true
+}
